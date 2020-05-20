@@ -48,6 +48,12 @@ $ sudo chown -R `whoami`:admin /usr/local/bin
 ```
 
 ## 3. Rubyをインストールしよう
+### 3-1. rbenv と ruby-buildをインストールしましょう
+Rubyの土台となる、rbenvとruby-buildを、Homebrewを用いてインストールします。以下のコマンドを実行しましょう。<br>
+```
+$ brew install rbenv ruby-build
+```
+
 
 ### 3-2. rbenvをどこからも使用できるようにしよう
 ```
@@ -107,12 +113,12 @@ $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mysql\@5.7.plist
 ### 4-3. mysqlコマンドをどこからでも実行できるようにしましょう
 ```
 # mysqlのコマンドを実行できるようにする
-$ echo 'export PATH="/usr/local/opt/mysql@5.6/bin:$PATH"' >> ~/.zshrc
+$ echo 'export PATH="/usr/local/opt/mysql@5.7/bin:$PATH"' >> ~/.zshrc
 $ source ~/.zshrc
 # mysqlのコマンドが打てるか確認する
 $ which mysql
 # 以下のように表示されれば成功
-/usr/local/opt/mysql@5.6/bin/mysql
+/usr/local/opt/mysql@5.7/bin/mysql
 ```
 
 ## 5. Railsを用意しよう
